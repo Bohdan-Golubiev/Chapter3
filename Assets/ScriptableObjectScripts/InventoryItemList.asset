@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c62bc49de28f1d849854d24e48d08af4, type: 3}
+  m_Name: InventoryItemList
+  m_EditorClassIdentifier: 
+  itemList:
+  - itemName: Ice
+    itemIcon: {fileID: 2800000, guid: 25b4465305d7914478ec4230f131b33c, type: 3}
+    itemObject: {fileID: -2444658904576976655, guid: d931401f2cda7b94f8db8aaf938e20b0, type: 3}
+    isUnique: 0
+    isIndestructible: 0
+    isQuestItem: 0
+    isStackable: 1
+    destroyOnUse: 0
+    encumbranceValue: 5
+  - itemName: Ball
+    itemIcon: {fileID: 2800000, guid: 2d2b7114283ae89409abd05afe20f7b4, type: 3}
+    itemObject: {fileID: 2952384528401542613, guid: 869eb16705f258b41a036bb8b0871515, type: 3}
+    isUnique: 1
+    isIndestructible: 0
+    isQuestItem: 0
+    isStackable: 0
+    destroyOnUse: 0
+    encumbranceValue: 0
