@@ -3,11 +3,11 @@ using UnityEngine;
 [System.Serializable]
 public class MyInventoryItem
 {
-    public string itemName = "New Item";
-    public Sprite itemIcon = null;
-    public Rigidbody itemObject = null;
-    public bool isUnique = false;
-    public bool isStackable = false;
-    public int encumbranceValue = 0;
-    public int amount = 0;
+    public string ItemName = "New Item";
+    public Sprite ItemIcon = null;
+    public Rigidbody ItemObject = null;
+    public bool IsUnique = false;
+    public bool IsStackable = false;
+    public int EncumbranceValue = 0;
+    public int Amount = 0;
 }

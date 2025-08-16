@@ -5,6 +5,5 @@ public class SpawnManagerScriptableObject : ScriptableObject
 {
     public string PrefabName;
 
-    public int NumberOfPrefabsToCreate;
     public Vector3[] SpawnPoints;
 }

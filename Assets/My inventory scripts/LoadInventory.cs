@@ -5,8 +5,8 @@ using UnityEngine.UI;
 public class LoadInventory : MonoBehaviour
 {
     public MyInventoryItemList MyInventoryItemList;
-    public GameObject itemUI;
-    public Transform contentParent;
+    public GameObject ItemUI;
+    public Transform ContentParent;
     void Start()
     {
         LoadInventoryUI();
@@ -16,11 +16,11 @@ public class LoadInventory : MonoBehaviour
         int count = MyInventoryItemList.MyItemList.Count;
         if (count == 0) return;
 
-        float itemWidth = ((RectTransform)itemUI.transform).rect.width;
+        float itemWidth = ((RectTransform)ItemUI.transform).rect.width;
         float spacing = 30f;
         float totalWidth = count * itemWidth + (count - 1) * spacing;
 
-        float parentWidth = ((RectTransform)contentParent).rect.width;
+        float parentWidth = ((RectTransform)ContentParent).rect.width;
 
         float startX = -totalWidth / 2 + itemWidth / 2;
 
@@ -28,7 +28,7 @@ public class LoadInventory : MonoBehaviour
         {
             var item = MyInventoryItemList.MyItemList[i];
 
-            GameObject obj = Instantiate(itemUI, contentParent);
+            GameObject obj = Instantiate(ItemUI, ContentParent);
             RectTransform rt = obj.GetComponent<RectTransform>();
 
             float x = startX + i * (itemWidth + spacing);
@@ -38,9 +38,9 @@ public class LoadInventory : MonoBehaviour
             TextMeshProUGUI nameText = obj.transform.Find("NameItem").GetComponent<TextMeshProUGUI>();
             TextMeshProUGUI amountText = obj.transform.Find("Amount").GetComponent<TextMeshProUGUI>();
 
-            icon.sprite = item.itemIcon;
-            nameText.text = item.itemName;
-            amountText.text = "x" + item.amount;
+            icon.sprite = item.ItemIcon;
+            nameText.text = item.ItemName;
+            amountText.text = "x" + item.Amount;
         }
     }
 }

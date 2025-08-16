@@ -12,6 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 56d869b884ae6e04994fa06c3fe06ecb, type: 3}
   m_Name: MyData
   m_EditorClassIdentifier: 
-  PrefabName: 
-  NumberOfPrefabsToCreate: 0
-  SpawnPoints: []
+  PrefabName: Ice
+  SpawnPoints:
+  - {x: 0, y: 1, z: 0}
+  - {x: 2, y: 1, z: 2}
+  - {x: 4, y: 1, z: 4}
+  - {x: -2, y: 1, z: -2}
+  - {x: -4, y: 1, z: -4}

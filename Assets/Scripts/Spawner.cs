@@ -17,7 +17,7 @@ public class Spawner : MonoBehaviour
     {
         int currentSpawnPointIndex = 0;
 
-        for (int i = 0; i < SpawnManagerValues.NumberOfPrefabsToCreate; i++)
+        for (int i = 0; i < SpawnManagerValues.SpawnPoints.Length; i++)
         {
             GameObject currentEntity = Instantiate(EntityToSpawn, SpawnManagerValues.SpawnPoints[currentSpawnPointIndex], Quaternion.identity);
 

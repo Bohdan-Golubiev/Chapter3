@@ -269,8 +269,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 49637650c6c2572478025cc016706307, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  EntityToSpawn: {fileID: 0}
-  SpawnManagerValues: {fileID: 0}
+  EntityToSpawn: {fileID: 2522484606873207484, guid: d931401f2cda7b94f8db8aaf938e20b0, type: 3}
+  SpawnManagerValues: {fileID: 11400000, guid: 05f4e9ce7bebb2b4ba1f554ad8ad0854, type: 2}
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0

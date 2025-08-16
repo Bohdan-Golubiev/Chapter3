@@ -13,24 +13,24 @@ MonoBehaviour:
   m_Name: MyInventory
   m_EditorClassIdentifier: 
   MyItemList:
-  - itemName: Ice Cube
-    itemIcon: {fileID: 21300000, guid: ab7b2633644b3c141b1399bf3c79c2eb, type: 3}
-    itemObject: {fileID: -2444658904576976655, guid: d931401f2cda7b94f8db8aaf938e20b0, type: 3}
-    isUnique: 0
-    isStackable: 1
-    encumbranceValue: 1
-    amount: 5
-  - itemName: Red Ball
-    itemIcon: {fileID: 21300000, guid: 195ddebb504de6b468a8a749cdcfa1a6, type: 3}
-    itemObject: {fileID: 2952384528401542613, guid: 869eb16705f258b41a036bb8b0871515, type: 3}
-    isUnique: 1
-    isStackable: 0
-    encumbranceValue: 5
-    amount: 1
-  - itemName: Stone Cube
-    itemIcon: {fileID: 21300000, guid: d9f1d9e8e334d9343b667765ba915d0e, type: 3}
-    itemObject: {fileID: 4057689784071163088, guid: 3e8b32b45bc28e44a82b8749993aa71d, type: 3}
-    isUnique: 0
-    isStackable: 1
-    encumbranceValue: 10
-    amount: 3
+  - ItemName: Red ball
+    ItemIcon: {fileID: 21300000, guid: 195ddebb504de6b468a8a749cdcfa1a6, type: 3}
+    ItemObject: {fileID: 2952384528401542613, guid: 869eb16705f258b41a036bb8b0871515, type: 3}
+    IsUnique: 0
+    IsStackable: 1
+    EncumbranceValue: 1
+    Amount: 3
+  - ItemName: Stone Block
+    ItemIcon: {fileID: 21300000, guid: d9f1d9e8e334d9343b667765ba915d0e, type: 3}
+    ItemObject: {fileID: 4057689784071163088, guid: 3e8b32b45bc28e44a82b8749993aa71d, type: 3}
+    IsUnique: 0
+    IsStackable: 1
+    EncumbranceValue: 5
+    Amount: 64
+  - ItemName: Ice Cube
+    ItemIcon: {fileID: 21300000, guid: ab7b2633644b3c141b1399bf3c79c2eb, type: 3}
+    ItemObject: {fileID: -2444658904576976655, guid: d931401f2cda7b94f8db8aaf938e20b0, type: 3}
+    IsUnique: 0
+    IsStackable: 1
+    EncumbranceValue: 2
+    Amount: 10

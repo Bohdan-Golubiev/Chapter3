@@ -4,9 +4,9 @@ using UnityEngine;
 
 public class MyInventoryDynamic : MonoBehaviour
 {
-    public MyInventoryItemList myInventoryItemList;
-    public GameObject itemUI;
-    public Transform contentParent;
+    public MyInventoryItemList MyInventoryItemList;
+    public GameObject ItemUI;
+    public Transform ContentParent;
 
     private List<MyInventoryItem> _inventoryIist;
 
@@ -14,17 +14,17 @@ public class MyInventoryDynamic : MonoBehaviour
     {
         _inventoryIist = new List<MyInventoryItem>();
 
-        foreach (var item in myInventoryItemList.MyItemList)
+        foreach (var item in MyInventoryItemList.MyItemList)
         {
             MyInventoryItem copy = new MyInventoryItem
             {
-                itemName = item.itemName,
-                itemIcon = item.itemIcon,
-                itemObject = item.itemObject,
-                isUnique = item.isUnique,
-                isStackable = item.isStackable,
-                encumbranceValue = item.encumbranceValue,
-                amount = item.amount
+                ItemName = item.ItemName,
+                ItemIcon = item.ItemIcon,
+                ItemObject = item.ItemObject,
+                IsUnique = item.IsUnique,
+                IsStackable = item.IsStackable,
+                EncumbranceValue = item.EncumbranceValue,
+                Amount = item.Amount
             };
             _inventoryIist.Add(copy);
         }
@@ -47,15 +47,15 @@ public class MyInventoryDynamic : MonoBehaviour
         { 
             return; 
         }
-        if (_inventoryIist[index].amount > 0)
+        if (_inventoryIist[index].Amount > 0)
         {
-            _inventoryIist[index].amount--;
-            RefreshComponent(_inventoryIist[index].itemName, _inventoryIist[index].amount);
+            _inventoryIist[index].Amount--;
+            RefreshComponent(_inventoryIist[index].ItemName, _inventoryIist[index].Amount);
         }
     }
     private void RefreshComponent(string nameText, int newAmount)
     {
-        foreach (Transform child in contentParent.transform)
+        foreach (Transform child in ContentParent.transform)
         {
             string editItem = child.transform.Find("NameItem").GetComponent<TextMeshProUGUI>().text;
             if(nameText==editItem)

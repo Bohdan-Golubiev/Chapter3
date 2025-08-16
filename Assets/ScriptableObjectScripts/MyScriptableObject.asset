@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f6b5779777353d24fba74e816f9c601e, type: 3}
   m_Name: MyScriptableObject
   m_EditorClassIdentifier: 
-  objectName: New MyScriptableObject
+  objectName: Ice
   colorIsRandom: 1
   thisColor: {r: 1, g: 1, b: 1, a: 1}
   spawnPoints:

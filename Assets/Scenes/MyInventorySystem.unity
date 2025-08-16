@@ -703,9 +703,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93f646c1b1938ca489712ae064600e71, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  myInventoryItemList: {fileID: 11400000, guid: bd518287e4e8a5c44ae26493377ffe70, type: 2}
-  itemUI: {fileID: 2777013318416436506, guid: b84909950b21c1d46b6bdb48be33711b, type: 3}
-  contentParent: {fileID: 1908519308}
+  MyInventoryItemList: {fileID: 11400000, guid: bd518287e4e8a5c44ae26493377ffe70, type: 2}
+  ItemUI: {fileID: 2777013318416436506, guid: b84909950b21c1d46b6bdb48be33711b, type: 3}
+  ContentParent: {fileID: 1908519308}
 --- !u!1 &1565477947
 GameObject:
   m_ObjectHideFlags: 0
@@ -739,8 +739,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   MyInventoryItemList: {fileID: 11400000, guid: bd518287e4e8a5c44ae26493377ffe70, type: 2}
-  itemUI: {fileID: 2777013318416436506, guid: b84909950b21c1d46b6bdb48be33711b, type: 3}
-  contentParent: {fileID: 1908519308}
+  ItemUI: {fileID: 2777013318416436506, guid: b84909950b21c1d46b6bdb48be33711b, type: 3}
+  ContentParent: {fileID: 1908519308}
 --- !u!114 &1565477949
 MonoBehaviour:
   m_ObjectHideFlags: 0
